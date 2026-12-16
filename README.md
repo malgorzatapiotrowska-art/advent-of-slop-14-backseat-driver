@@ -1,32 +1,11 @@
-# My Advent of AI Slop entry
+# The Snail Opera
 
-A template for [Advent of AI Slop](https://advent-of-slop.quesma.com): one small web page a day, 1 to 24 December
-2026, built with any AI tool and published on your own GitHub Pages. One copy of this template per day.
+[Day 14 of Advent of AI Slop](https://advent-of-slop.quesma.com/day/14/) — Backseat driver.
 
-1. **Use this template** (the green button above) to make your own copy. Owner: you. Visibility: public. Name: the
-   one shown behind the day's door, such as `advent-of-slop-01-living-fishtank`.
-2. Switch on publishing, as below.
-3. Tell your coding agent what you want to build, and give it the instructions shown next to the day's idea.
+Enable the microphone, give the room a quiet moment, then hum to start. A sustained voiced tone moves Ruby. Rest between phrases to restore breath and resume on a gold strip for a sprint. Hum again after the curtain call for a rematch. The microphone can be disconnected at any time.
 
-## Publishing
+## Sources and production
 
-Every push to `main` publishes the page at `https://<you>.github.io/<repository>/`. GitHub needs it switched on
-once per repository:
+Original artwork, characters and game logic made in Codex with GPT-6 using the [Advent template](https://github.com/QuesmaOrg/advent-of-slop-template). The session did not provide a verified token count. All scenery is drawn in Canvas with system fonts. No external media or recordings are used. [Web Audio](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) analyzes the microphone locally.
 
-- **Settings > Pages > Source: GitHub Actions**
-- or, with the GitHub CLI: `gh api -X POST "repos/{owner}/{repo}/pages" -f build_type=workflow`
-
-If a "Publish" run failed before that, open it in the **Actions** tab and press **Re-run all jobs**.
-
-## More
-
-Step by step, from no GitHub account at all: [how to start](https://advent-of-slop.quesma.com/start/).
-
-It is Vite and TypeScript with pnpm, and a workflow that publishes every push to `main`. What you build is yours
-to choose. Details for you and your agent: [AGENTS.md](AGENTS.md).
-
-```sh
-pnpm install
-pnpm dev      # http://localhost:5173/
-pnpm build
-```
+Run `pnpm install`, `pnpm dev` and `pnpm build`. Microphone access requires localhost or HTTPS.
